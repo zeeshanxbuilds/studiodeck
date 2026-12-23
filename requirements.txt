@@ -1,0 +1,6 @@
+# DeepFace runs on ONNX Runtime, which is part of its base install. No TensorFlow
+# or PyTorch is needed; indexer.py sets DEEPFACE_BACKEND_ENGINE=onnx.
+flet[desktop]>=1.0
+deepface>=0.0.106
+numpy>=1.26
+Pillow>=10.0
