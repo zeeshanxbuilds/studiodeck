@@ -208,6 +208,9 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+
+
+
 # Ruff stuff:
 .ruff_cache/
 
@@ -221,3 +224,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+
+
+# shameer i addded these so there would be no accidental push of Local AI model weights & vector indexes
+models/
+*.onnx
+*.pt
+*.pth
+*.h5
+*.faiss
+*.db
+
+# use this folder_name shameer for Test photos added the .env as well baki upeer python ki libraries and buildartifacts bhi add kar di hy 
+sample_photos/
+.env
